@@ -6,14 +6,19 @@
 
 > Free, defense-first networking and cybersecurity learning for students.
 
+🌐 **Live site:** https://netseclearn.netlify.app
+
 </div>
 
 ---
 
 NetSecLearn teaches networking fundamentals with a security mindset. It is a single-page site built with plain HTML, CSS and JavaScript, with no frameworks and nothing to install.
 
+## Live site
+Visit **https://netseclearn.netlify.app** to start learning. No download needed.
+
 ## What is this repository?
-This repository contains the source code of **NetSecLearn**. The whole site is one file, `index.html`. It is not hosted online, so download the file and open it in your browser to start learning (see **Run it** below).
+This repository contains the source code of **NetSecLearn**. The whole site is one file, `index.html`, and it is also live at the link above. To run a copy on your own computer, download `index.html` and open it in your browser (see **Run it** below).
 
 ## What's inside
 - **12 lessons**, from "What is Networking?" to ARP, DNS, routing, firewalls, VPNs, Wi-Fi security and packet analysis
@@ -27,8 +32,8 @@ This repository contains the source code of **NetSecLearn**. The whole site is o
 - **Search and progress tracking** (saved only in your own browser)
 
 ## Run it
-1. Download `index.html`
-2. Open it in any modern browser
+1. Visit the live site above, or download `index.html`
+2. To run the downloaded file, open it in any modern browser
 
 An internet connection is only needed to load the web fonts.
 
@@ -47,7 +52,7 @@ Everything here is for education and defence. Only test systems you own or have 
 - Free certification-prep resources
 
 ## Creator
-**Shivendra Kumar Sinha**, BCA Cybersecurity student 
+**Shivendra Kumar Sinha**, BCA Cybersecurity student.
 [LinkedIn](https://www.linkedin.com/in/shivendra-kumar-sinha-a5a3b2330/)
 
 ## Copyright
