@@ -12,7 +12,7 @@
 
 ---
 
-NetSecLearn teaches networking fundamentals with a security mindset. It is a single-page site built with plain HTML, CSS and JavaScript, with no frameworks and nothing to install.
+NetSecLearn teaches networking fundamentals with a security mindset. It is a single-page site built with plain web code, with no frameworks and nothing to install.
 
 ## Live site
 Visit **https://netseclearn.netlify.app** to start learning. No download needed.
